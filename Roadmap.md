@@ -14,9 +14,5 @@ The current version of Dash-Admin simply generates a few boilerplate files that 
 The next version to be released will include simple user management through the CLI and through an admin page on the web.  
 
 ### Future goals:
-* responsive CSS boilerplate for page layout to be used via themes
-* simple API for theme development
-* detailed documentation for the above elements
 * routing for static files
 * customization via CLI (i.e. accept defaults or choose which elements to include)
-* support for other databases through SQLAlchemy
